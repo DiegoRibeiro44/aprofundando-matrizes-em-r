@@ -32,7 +32,7 @@ diag(2) #Criando uma matriz diagonal
 
 ```{r}
 t(A)
-isSymmetric(A)## verificando se B é uma matriz simétrica ( Ela é igual a sua transposta? )
+isSymmetric(A)## verificando se A é uma matriz simétrica ( Ela é igual a sua transposta? )
 C=matrix(c(0,2,-3,-2,0,-1,3,1,0),byrow=T,nrow=3)
 t(C)==-C       ## É uma matriz anti-simétrica?
 #A %*% B        #O produto de A e B existe?
@@ -46,7 +46,7 @@ A %*% D
 det(D)  #Calculando o determinante
 E=matrix(c(4,3,1,1),byrow=T,nrow = 2)
 det(E)         #Calculando o determinante
-solve(E)       # Inversa da matriz L ( L %*%  X = I)
+solve(E)       # Inversa da matriz E ( E %*%  X = I)
 cbind(D, c(1, 2))  #Adicionando coluna
 rbind(D, c(1, 2))  #Adicionando linha
 rownames(D)=c("A","B") # nomeando linhas
